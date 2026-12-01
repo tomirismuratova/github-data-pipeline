@@ -1,0 +1,30 @@
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Playwright
+playwright-report/
+test-results/
+
+# Mac
+.DS_Store
+
+# Temporary files
+*.log
+# Include project SQLite database
+!data/output.db
+
+# Airflow local files
+airflow/airflow.cfg
+airflow/logs/
+airflow/simple_auth_manager_passwords.json.generated

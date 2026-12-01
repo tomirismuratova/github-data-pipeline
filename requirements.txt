@@ -1,0 +1,6 @@
+
+playwright
+pandas
+requests
+python-dotenv
+beautifulsoup4
